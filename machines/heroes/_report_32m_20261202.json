@@ -1,0 +1,968 @@
+{
+ "h3220gn": {
+  "hero_src": "H3220GN 1.png",
+  "hero": {
+   "src": "F:\\Flatbed UV Solutions\\H3220GN\\Photos 2025.08\\H3220GN 1.png",
+   "subject": [
+    5673,
+    1520
+   ],
+   "placed": [
+    1766,
+    473
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.44
+  },
+  "hero_kb": 417,
+  "gallery": [
+   {
+    "file": "h3220gn-01.webp",
+    "src": "H3220GN 1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 21
+   },
+   {
+    "file": "h3220gn-02.webp",
+    "src": "H3220GN 2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 36
+   },
+   {
+    "file": "h3220gn-03.webp",
+    "src": "H3220GN 3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 40
+   },
+   {
+    "file": "h3220gn-04.webp",
+    "src": "H3220GN 4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 15
+   },
+   {
+    "file": "h3220gn-05.webp",
+    "src": "H3220GN 5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 29
+   },
+   {
+    "file": "h3220gn-06.webp",
+    "src": "H3220GN 6.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 27
+   },
+   {
+    "file": "h3220gn-07.webp",
+    "src": "H3220GN 7.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 18
+   },
+   {
+    "file": "h3220gn-08.webp",
+    "src": "H3220GN 8.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 20
+   }
+  ]
+ },
+ "aq3202uv": {
+  "hero_src": "AQ3202UV.1.png",
+  "hero": {
+   "src": "F:\\RTR UV Solutions\\ThunderJet AQ3202UV\\Photos 2026.04\\AQ3202UV.1.png",
+   "subject": [
+    5360,
+    1481
+   ],
+   "placed": [
+    1766,
+    488
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.45
+  },
+  "hero_kb": 420,
+  "gallery": [
+   {
+    "file": "aq3202uv-01.webp",
+    "src": "AQ3202UV.1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 22
+   },
+   {
+    "file": "aq3202uv-02.webp",
+    "src": "AQ3202UV.2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 37
+   },
+   {
+    "file": "aq3202uv-03.webp",
+    "src": "AQ3202UV.3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 37
+   },
+   {
+    "file": "aq3202uv-04.webp",
+    "src": "AQ3202UV.4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 26
+   },
+   {
+    "file": "aq3202uv-05.webp",
+    "src": "AQ3202UV.5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 45
+   },
+   {
+    "file": "aq3202uv-06.webp",
+    "src": "AQ3202UV.7.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 14
+   },
+   {
+    "file": "aq3202uv-07.webp",
+    "src": "AQ3202UV.8.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 18
+   }
+  ]
+ },
+ "gzm32km-pro": {
+  "hero_src": "GZM32KM PRO  1.png",
+  "hero": {
+   "src": "F:\\RTR UV Solutions\\GZM32KM PRO\\Photos\\GZM32KM PRO  1.png",
+   "subject": [
+    1295,
+    346
+   ],
+   "placed": [
+    1766,
+    472
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.44
+  },
+  "hero_kb": 444,
+  "gallery": [
+   {
+    "file": "gzm32km-pro-01.webp",
+    "src": "GZM32KM PRO  1.png",
+    "size": [
+     1440,
+     350
+    ],
+    "kb": 18
+   },
+   {
+    "file": "gzm32km-pro-02.webp",
+    "src": "GZM32KM PRO  2.png",
+    "size": [
+     1440,
+     642
+    ],
+    "kb": 37
+   },
+   {
+    "file": "gzm32km-pro-03.webp",
+    "src": "GZM32KM PRO  3.png",
+    "size": [
+     1440,
+     681
+    ],
+    "kb": 36
+   },
+   {
+    "file": "gzm32km-pro-04.webp",
+    "src": "GZM32KM PRO  4.png",
+    "size": [
+     1440,
+     336
+    ],
+    "kb": 16
+   },
+   {
+    "file": "gzm32km-pro-05.webp",
+    "src": "GZM32KM PRO  5.png",
+    "size": [
+     1440,
+     630
+    ],
+    "kb": 35
+   },
+   {
+    "file": "gzm32km-pro-06.webp",
+    "src": "GZM32KM PRO  6.png",
+    "size": [
+     1440,
+     627
+    ],
+    "kb": 32
+   },
+   {
+    "file": "gzm32km-pro-07.webp",
+    "src": "GZM32KM PRO  7.png",
+    "size": [
+     1440,
+     908
+    ],
+    "kb": 19
+   },
+   {
+    "file": "gzm32km-pro-08.webp",
+    "src": "GZM32KM PRO  8.png",
+    "size": [
+     1440,
+     907
+    ],
+    "kb": 16
+   }
+  ]
+ },
+ "gzh32km": {
+  "hero_src": "front.png",
+  "hero": {
+   "src": "F:\\RTR UV Solutions\\GZH32KM\\Photos 2024.06.25\\front.png",
+   "subject": [
+    5938,
+    1552
+   ],
+   "placed": [
+    1766,
+    462
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.43
+  },
+  "hero_kb": 369,
+  "gallery": [
+   {
+    "file": "gzh32km-01.webp",
+    "src": "front.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 19
+   },
+   {
+    "file": "gzh32km-02.webp",
+    "src": "left front.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 41
+   },
+   {
+    "file": "gzh32km-03.webp",
+    "src": "left rear.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 33
+   },
+   {
+    "file": "gzh32km-04.webp",
+    "src": "rear.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 18
+   },
+   {
+    "file": "gzh32km-05.webp",
+    "src": "right front.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 38
+   },
+   {
+    "file": "gzh32km-06.webp",
+    "src": "right side.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 10
+   }
+  ]
+ },
+ "gzh52km-pro": {
+  "hero_src": "H52KM PRO 1.png",
+  "hero": {
+   "src": "F:\\RTR UV Solutions\\GZH52KM PRO\\Photos 2025.11.10\\H52KM PRO 1.png",
+   "subject": [
+    6410,
+    1406
+   ],
+   "placed": [
+    1766,
+    387
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.36
+  },
+  "hero_kb": 388,
+  "gallery": [
+   {
+    "file": "gzh52km-pro-01.webp",
+    "src": "H52KM PRO 1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 23
+   },
+   {
+    "file": "gzh52km-pro-02.webp",
+    "src": "H52KM PRO 2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 47
+   },
+   {
+    "file": "gzh52km-pro-03.webp",
+    "src": "H52KM PRO 3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 49
+   },
+   {
+    "file": "gzh52km-pro-04.webp",
+    "src": "H52KM PRO 4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 18
+   },
+   {
+    "file": "gzh52km-pro-05.webp",
+    "src": "H52KM PRO 5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 31
+   },
+   {
+    "file": "gzh52km-pro-06.webp",
+    "src": "H52KM PRO 6.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 33
+   },
+   {
+    "file": "gzh52km-pro-07.webp",
+    "src": "H52KM PRO 7.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 6
+   },
+   {
+    "file": "gzh52km-pro-08.webp",
+    "src": "H52KM PRO 8.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 7
+   }
+  ]
+ },
+ "gzf3208d": {
+  "hero_src": "GZF3208D.1.png",
+  "hero": {
+   "src": "F:\\Hybrid UV Solutions\\GZF3208D\\Photos 2025.07.31\\GZF3208D.1.png",
+   "subject": [
+    6145,
+    1424
+   ],
+   "placed": [
+    1766,
+    409
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.38
+  },
+  "hero_kb": 356,
+  "gallery": [
+   {
+    "file": "gzf3208d-01.webp",
+    "src": "GZF3208D.1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 21
+   },
+   {
+    "file": "gzf3208d-02.webp",
+    "src": "GZF3208D.2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 40
+   },
+   {
+    "file": "gzf3208d-03.webp",
+    "src": "GZF3208D.3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 45
+   },
+   {
+    "file": "gzf3208d-04.webp",
+    "src": "GZF3208D.4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 15
+   },
+   {
+    "file": "gzf3208d-05.webp",
+    "src": "GZF3208D.5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 30
+   },
+   {
+    "file": "gzf3208d-06.webp",
+    "src": "GZF3208D.6.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 27
+   },
+   {
+    "file": "gzf3208d-07.webp",
+    "src": "GZF3208D.7.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 7
+   },
+   {
+    "file": "gzf3208d-08.webp",
+    "src": "GZF3208D.8.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 7
+   }
+  ]
+ },
+ "gzf3200k": {
+  "hero_src": "F3200K 20230131.png",
+  "hero": {
+   "src": "F:\\Hybrid UV Solutions\\GZF3200K\\Photos\\F3200K 20230131.png",
+   "subject": [
+    18936,
+    5046
+   ],
+   "placed": [
+    1766,
+    471
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.44
+  },
+  "hero_kb": 442,
+  "gallery": [
+   {
+    "file": "gzf3200k-01.webp",
+    "src": "F3200K 20230131.png",
+    "size": [
+     1920,
+     512
+    ],
+    "kb": 28
+   }
+  ]
+ },
+ "gzf32gn-pro": {
+  "hero_src": "F32GN PRO.1.png",
+  "hero": {
+   "src": "F:\\Hybrid UV Solutions\\GZF32GN PRO\\Photos 2026.01\\F32GN PRO.1.png",
+   "subject": [
+    5816,
+    1454
+   ],
+   "placed": [
+    1766,
+    442
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.41
+  },
+  "hero_kb": 436,
+  "gallery": [
+   {
+    "file": "gzf32gn-pro-01.webp",
+    "src": "F32GN PRO.1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 18
+   },
+   {
+    "file": "gzf32gn-pro-02.webp",
+    "src": "F32GN PRO.2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 30
+   },
+   {
+    "file": "gzf32gn-pro-03.webp",
+    "src": "F32GN PRO.3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 33
+   },
+   {
+    "file": "gzf32gn-pro-04.webp",
+    "src": "F32GN PRO.4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 17
+   },
+   {
+    "file": "gzf32gn-pro-05.webp",
+    "src": "F32GN PRO.5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 31
+   },
+   {
+    "file": "gzf32gn-pro-06.webp",
+    "src": "F32GN PRO.6.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 27
+   },
+   {
+    "file": "gzf32gn-pro-07.webp",
+    "src": "F32GN PRO.7.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 10
+   },
+   {
+    "file": "gzf32gn-pro-08.webp",
+    "src": "F32GN PRO.8.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 11
+   }
+  ]
+ },
+ "gzf32km-pro": {
+  "hero_src": "F32KM PRO 1.png",
+  "hero": {
+   "src": "F:\\Hybrid UV Solutions\\GZF32KM PRO\\Photos 2026.01\\F32KM PRO 1.png",
+   "subject": [
+    5013,
+    2085
+   ],
+   "placed": [
+    1706,
+    709
+   ],
+   "fill_w": 0.89,
+   "fill_h": 0.66
+  },
+  "hero_kb": 1023,
+  "gallery": [
+   {
+    "file": "gzf32km-pro-01.webp",
+    "src": "F32KM PRO 1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 43
+   },
+   {
+    "file": "gzf32km-pro-02.webp",
+    "src": "F32KM PRO 2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 46
+   },
+   {
+    "file": "gzf32km-pro-03.webp",
+    "src": "F32KM PRO 3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 26
+   },
+   {
+    "file": "gzf32km-pro-04.webp",
+    "src": "F32KM PRO 4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 34
+   },
+   {
+    "file": "gzf32km-pro-05.webp",
+    "src": "F32KM PRO 5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 19
+   },
+   {
+    "file": "gzf32km-pro-06.webp",
+    "src": "F32KM PRO 6.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 21
+   }
+  ]
+ },
+ "gzr5200km": {
+  "hero_src": "R5200KM front 20240330.png",
+  "hero": {
+   "src": "F:\\Hybrid UV Solutions\\GZR5200KM\\GZR5200KM Photo 2024.03.30\\R5200KM front 20240330.png",
+   "subject": [
+    3159,
+    573
+   ],
+   "placed": [
+    1766,
+    320
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.3
+  },
+  "hero_kb": 364,
+  "gallery": [
+   {
+    "file": "gzr5200km-01.webp",
+    "src": "R5200KM front 20240330.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 20
+   },
+   {
+    "file": "gzr5200km-02.webp",
+    "src": "R5200KM left front 20240330.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 57
+   },
+   {
+    "file": "gzr5200km-03.webp",
+    "src": "R5200KM left rear 20240330.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 51
+   },
+   {
+    "file": "gzr5200km-04.webp",
+    "src": "R5200KM Rear 20240330.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 17
+   },
+   {
+    "file": "gzr5200km-05.webp",
+    "src": "R5200KM right front 20240330.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 54
+   },
+   {
+    "file": "gzr5200km-06.webp",
+    "src": "R5200KM right rear 20240330.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 48
+   }
+  ]
+ },
+ "thunderjet-aq3202s": {
+  "hero_src": "20260105 AQ3202S.1.png",
+  "hero": {
+   "src": "F:\\Eco-solvent Solutions\\ThunderJet AQ3202S\\Photos 2026.01\\20260105 AQ3202S.1.png",
+   "subject": [
+    5378,
+    1442
+   ],
+   "placed": [
+    1766,
+    474
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.44
+  },
+  "hero_kb": 461,
+  "gallery": [
+   {
+    "file": "thunderjet-aq3202s-01.webp",
+    "src": "20260105 AQ3202S.1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 24
+   },
+   {
+    "file": "thunderjet-aq3202s-02.webp",
+    "src": "20260105 AQ3202S.2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 38
+   },
+   {
+    "file": "thunderjet-aq3202s-03.webp",
+    "src": "20260105 AQ3202S.3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 37
+   },
+   {
+    "file": "thunderjet-aq3202s-04.webp",
+    "src": "20260105 AQ3202S.4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 29
+   },
+   {
+    "file": "thunderjet-aq3202s-05.webp",
+    "src": "20260105 AQ3202S.5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 41
+   },
+   {
+    "file": "thunderjet-aq3202s-06.webp",
+    "src": "20260105 AQ3202S.6.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 41
+   },
+   {
+    "file": "thunderjet-aq3202s-07.webp",
+    "src": "20260105 AQ3202S.7.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 16
+   },
+   {
+    "file": "thunderjet-aq3202s-08.webp",
+    "src": "20260105 AQ3202S.8.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 20
+   }
+  ]
+ },
+ "thunderjet-aq3208s": {
+  "hero_src": "AQ3208S.1.png",
+  "hero": {
+   "src": "F:\\Eco-solvent Solutions\\ThunderJet AQ3208S\\Photos 2026.01\\AQ3208S.1.png",
+   "subject": [
+    5372,
+    1420
+   ],
+   "placed": [
+    1766,
+    467
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.43
+  },
+  "hero_kb": 445,
+  "gallery": [
+   {
+    "file": "thunderjet-aq3208s-01.webp",
+    "src": "AQ3208S.1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 25
+   },
+   {
+    "file": "thunderjet-aq3208s-02.webp",
+    "src": "AQ3208S.2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 34
+   },
+   {
+    "file": "thunderjet-aq3208s-03.webp",
+    "src": "AQ3208S.3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 34
+   },
+   {
+    "file": "thunderjet-aq3208s-04.webp",
+    "src": "AQ3208S.4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 28
+   },
+   {
+    "file": "thunderjet-aq3208s-05.webp",
+    "src": "AQ3208S.5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 45
+   },
+   {
+    "file": "thunderjet-aq3208s-06.webp",
+    "src": "AQ3208S.6.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 46
+   },
+   {
+    "file": "thunderjet-aq3208s-07.webp",
+    "src": "AQ3208S.7.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 15
+   },
+   {
+    "file": "thunderjet-aq3208s-08.webp",
+    "src": "AQ3208S.8.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 16
+   }
+  ]
+ }
+}
