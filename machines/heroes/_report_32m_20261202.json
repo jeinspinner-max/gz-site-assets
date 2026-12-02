@@ -964,5 +964,96 @@
     "kb": 16
    }
   ]
+ },
+ "apsaras-g5p": {
+  "hero_src": "Apasras G5P.1.png",
+  "hero": {
+   "src": "F:\\Textile Solutions\\Apsaras G5P\\Photos 2026.01\\Apasras G5P.1.png",
+   "subject": [
+    6196,
+    1953
+   ],
+   "placed": [
+    1766,
+    557
+   ],
+   "fill_w": 0.92,
+   "fill_h": 0.52
+  },
+  "hero_kb": 532,
+  "gallery": [
+   {
+    "file": "apsaras-g5p-01.webp",
+    "src": "Apasras G5P.1.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 32
+   },
+   {
+    "file": "apsaras-g5p-02.webp",
+    "src": "Apasras G5P.2.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 40
+   },
+   {
+    "file": "apsaras-g5p-03.webp",
+    "src": "Apasras G5P.3.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 39
+   },
+   {
+    "file": "apsaras-g5p-04.webp",
+    "src": "Apasras G5P.4.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 32
+   },
+   {
+    "file": "apsaras-g5p-05.webp",
+    "src": "Apasras G5P.5.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 55
+   },
+   {
+    "file": "apsaras-g5p-06.webp",
+    "src": "Apasras G5P.6.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 50
+   },
+   {
+    "file": "apsaras-g5p-07.webp",
+    "src": "Apasras G5P.7.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 16
+   },
+   {
+    "file": "apsaras-g5p-08.webp",
+    "src": "Apasras G5P.8.png",
+    "size": [
+     1920,
+     1080
+    ],
+    "kb": 19
+   }
+  ]
  }
 }
