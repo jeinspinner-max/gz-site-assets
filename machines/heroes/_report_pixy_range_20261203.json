@@ -1,0 +1,116 @@
+{
+ "pixy-t2-sk2": {
+  "hero_src": "pixy T2 2026.2.png",
+  "hero": {
+   "src": "C:\\Users\\User\\AppData\\Local\\Temp\\claude\\29abb69cf93759cc\\87a59be9-c5eb-4251-998d-5d2d7137be19\\scratchpad\\usbF\\DTF Textile Solutions\\Pixy T2\\Pixy T2 photos\\pixy T2 2026.2.png",
+   "subject": [
+    4735,
+    2988
+   ],
+   "placed": [
+    1385,
+    874
+   ],
+   "fill_w": 0.72,
+   "fill_h": 0.81
+  },
+  "gallery": [
+   "pixy-t2-sk2-01.webp",
+   "pixy-t2-sk2-02.webp",
+   "pixy-t2-sk2-03.webp",
+   "pixy-t2-sk2-04.webp",
+   "pixy-t2-sk2-05.webp",
+   "pixy-t2-sk2-06.webp",
+   "pixy-t2-sk2-07.webp",
+   "pixy-t2-sk2-08.webp",
+   "pixy-t2-sk2-09.webp"
+  ],
+  "sources": [
+   "pixy T2 2026.2.png",
+   "pixy T2 2026.9.png",
+   "pixy T2 2026.1.png",
+   "pixy T2 2026.5.png",
+   "pixy T2 2026.6.png",
+   "pixy T2 2026.4.png",
+   "pixy T2 2026.7.png",
+   "pixy T2 2026.8.png",
+   "pixy T2 2026.10.png"
+  ]
+ },
+ "pixy-t4-sk4": {
+  "hero_src": "Pixy T4&Pixy SK4.png",
+  "hero": {
+   "src": "C:\\Users\\User\\AppData\\Local\\Temp\\claude\\29abb69cf93759cc\\87a59be9-c5eb-4251-998d-5d2d7137be19\\scratchpad\\usbF\\DTF Textile Solutions\\Pixy T4\\Photos 2025.12.09\\Pixy T4&Pixy SK4.png",
+   "subject": [
+    5016,
+    2667
+   ],
+   "placed": [
+    1509,
+    802
+   ],
+   "fill_w": 0.79,
+   "fill_h": 0.74
+  },
+  "gallery": [
+   "pixy-t4-sk4-01.webp",
+   "pixy-t4-sk4-02.webp",
+   "pixy-t4-sk4-03.webp",
+   "pixy-t4-sk4-04.webp",
+   "pixy-t4-sk4-05.webp",
+   "pixy-t4-sk4-06.webp",
+   "pixy-t4-sk4-07.webp",
+   "pixy-t4-sk4-08.webp"
+  ],
+  "sources": [
+   "Pixy T4&Pixy SK4.png",
+   "Pixy T4.2.png",
+   "Pixy T4.3.png",
+   "Pixy T4.5.png",
+   "Pixy T4.6.png",
+   "Pixy T4.1.png",
+   "Pixy T4.7.png",
+   "Pixy T4.9.png"
+  ]
+ },
+ "pixy-t5-sk5": {
+  "hero_src": "Pixy T5&Pixy SK5.3.png",
+  "hero": {
+   "src": "C:\\Users\\User\\AppData\\Local\\Temp\\claude\\29abb69cf93759cc\\87a59be9-c5eb-4251-998d-5d2d7137be19\\scratchpad\\t5_zip\\Pixy T5&Pixy SK5.3.png",
+   "subject": [
+    4800,
+    3014
+   ],
+   "placed": [
+    1388,
+    872
+   ],
+   "fill_w": 0.72,
+   "fill_h": 0.81
+  },
+  "gallery": [
+   "pixy-t5-sk5-01.webp",
+   "pixy-t5-sk5-02.webp",
+   "pixy-t5-sk5-03.webp",
+   "pixy-t5-sk5-04.webp",
+   "pixy-t5-sk5-05.webp",
+   "pixy-t5-sk5-06.webp",
+   "pixy-t5-sk5-07.webp",
+   "pixy-t5-sk5-08.webp",
+   "pixy-t5-sk5-09.webp",
+   "pixy-t5-sk5-10.webp"
+  ],
+  "sources": [
+   "Pixy T5&Pixy SK5.3.png",
+   "Pixy T5&Pixy SK5.4.png",
+   "Pixy T5&Pixy SK5.1.png",
+   "Pixy T5&Pixy SK5.2.png",
+   "Pixy T5&Pixy SK5.5.png",
+   "Pixy T5&Pixy SK5.6.png",
+   "Pixy T5&Pixy SK5.7.png",
+   "Pixy T5&Pixy SK5.8.png",
+   "Pixy T5&Pixy SK5.9.png",
+   "Pixy T5&Pixy SK5.10.png"
+  ]
+ }
+}
