@@ -1,0 +1,77 @@
+{
+ "hero": {
+  "src": "AQ32UV 20260903.1.png",
+  "subject": [
+   5894,
+   1621
+  ],
+  "placed": [
+   1766,
+   486
+  ],
+  "fill_w": 0.92,
+  "fill_h": 0.45
+ },
+ "gallery": [
+  {
+   "file": "aq32uv-01.webp",
+   "src": "AQ32UV 20260903.1.png",
+   "view": "front view",
+   "kb": 26
+  },
+  {
+   "file": "aq32uv-02.webp",
+   "src": "AQ32UV 20260903.2.png",
+   "view": "front right view",
+   "kb": 43
+  },
+  {
+   "file": "aq32uv-03.webp",
+   "src": "AQ32UV 20260903.3.png",
+   "view": "front left view",
+   "kb": 44
+  },
+  {
+   "file": "aq32uv-04.webp",
+   "src": "AQ32UV 20260903.9.png",
+   "view": "high front view",
+   "kb": 50
+  },
+  {
+   "file": "aq32uv-05.webp",
+   "src": "AQ32UV 20260903.4.png",
+   "view": "rear view",
+   "kb": 28
+  },
+  {
+   "file": "aq32uv-06.webp",
+   "src": "AQ32UV 20260903.5.png",
+   "view": "rear left view",
+   "kb": 51
+  },
+  {
+   "file": "aq32uv-07.webp",
+   "src": "AQ32UV 20260903.6.png",
+   "view": "rear right view",
+   "kb": 46
+  },
+  {
+   "file": "aq32uv-08.webp",
+   "src": "AQ32UV 20260903.7.png",
+   "view": "left side view",
+   "kb": 18
+  },
+  {
+   "file": "aq32uv-09.webp",
+   "src": "AQ32UV 20260903.8.png",
+   "view": "right side view",
+   "kb": 17
+  },
+  {
+   "file": "aq32uv-10.webp",
+   "src": "AQ32UV 20260903.10.png",
+   "view": "top view",
+   "kb": 19
+  }
+ ]
+}
